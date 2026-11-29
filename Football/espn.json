@@ -1,32 +1,8 @@
 [
     {
-        "title": "Premier League live updates: Liverpool at Everton for 249th Merseyside derby",
-        "link": "https://www.espn.com/soccer/story/_/id/50614433/live-updates-everton-liverpool-arsenal-manchester-city",
-        "image_url": "https://a.espncdn.com/photo/2026/1129/r1752873_1024x576_16-9.jpg",
-        "w": 1024,
-        "h": 576,
-        "focus_y": 0.35,
-        "source_title1": "ESPN",
-        "source_title2": "Football",
-        "source_color": "#ff0021",
-        "flag": "🇺🇸"
-    },
-    {
-        "title": "Every eliminated MLS team: What worked and what didn't in 2026, what needs improving in 2027?",
-        "link": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027",
-        "image_url": "https://a.espncdn.com/photo/2026/1129/r1752869_1296x729_16-9.jpg",
-        "w": 1296,
-        "h": 729,
-        "focus_y": 0.35,
-        "source_title1": "ESPN",
-        "source_title2": "Football",
-        "source_color": "#ff0021",
-        "flag": "🇺🇸"
-    },
-    {
-        "title": "Transfer rumors, news: Manchester United eye move for defender Calvin Bassey",
+        "title": "Transfer rumors, news: Could Real Madrid's Endrick be on the move?",
         "link": "https://www.espn.com/soccer/story/_/id/50630837/transfer-rumors-news-manchester-united-bassey",
-        "image_url": "https://a.espncdn.com/photo/2026/1129/r1752856_1296x729_16-9.jpg",
+        "image_url": "https://a.espncdn.com/photo/2026/0908/r1713127_1296x729_16-9.jpg",
         "w": 1296,
         "h": 729,
         "focus_y": 0.35,
@@ -36,9 +12,9 @@
         "flag": "🇺🇸"
     },
     {
-        "title": "Concacaf W Championship: How USWNT qualified for World Cup, matchups, format",
-        "link": "https://www.espn.com/soccer/story/_/id/50474392/concacaf-w-championship-uswnt-world-cup-qualification",
-        "image_url": "https://a.espncdn.com/photo/2026/1128/r1752382_1296x729_16-9.jpg",
+        "title": "Jurriën Timber denies deliberate hair pull on Jérémy Doku in Arsenal-Man City draw",
+        "link": "https://www.espn.com/soccer/story/_/id/50636131/jurrien-timber-jeremy-doku-arsenal-man-city",
+        "image_url": "https://a.espncdn.com/photo/2026/1129/r1753159_1296x729_16-9.jpg",
         "w": 1296,
         "h": 729,
         "focus_y": 0.35,
@@ -48,9 +24,9 @@
         "flag": "🇺🇸"
     },
     {
-        "title": "2027 FIFA Women's World Cup: Format, who has qualified ahead of playoffs?",
-        "link": "https://www.espn.com/soccer/story/_/id/48983407/everything-need-know-2027-womens-world-cup-format-qualified-more",
-        "image_url": "https://a.espncdn.com/photo/2025/0514/r1492440_1296x729_16-9.jpg",
+        "title": "Erling Haaland's father fumes at 'joke' VAR call in Man City vs. Arsenal",
+        "link": "https://www.espn.com/soccer/story/_/id/50636077/erling-haaland-father-man-city-arsenal",
+        "image_url": "https://a.espncdn.com/photo/2026/1129/r1753152_1296x729_16-9.jpg",
         "w": 1296,
         "h": 729,
         "focus_y": 0.35,
@@ -60,21 +36,21 @@
         "flag": "🇺🇸"
     },
     {
-        "title": "Canada, Mexico clinch Women's World Cup berths, qualify for Olympics",
-        "link": "https://www.espn.com/soccer/story/_/id/50627958/canada-mexico-clinch-women-world-cup-olympic-berths",
-        "image_url": "https://a.espncdn.com/photo/2026/1129/r1752771_600x400_3-2.jpg",
-        "w": 600,
-        "h": 400,
-        "focus_y": 0.5,
+        "title": "Man City 'waiting for an apology' after VAR waves off Gyökeres handball",
+        "link": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball",
+        "image_url": "https://a.espncdn.com/photo/2026/1129/r1753149_1296x729_16-9.jpg",
+        "w": 1296,
+        "h": 728,
+        "focus_y": 0.35,
         "source_title1": "ESPN",
         "source_title2": "Football",
         "source_color": "#ff0021",
         "flag": "🇺🇸"
     },
     {
-        "title": "Matildas overcome Colombia, but defending pace is a concern heading into the World Cup",
-        "link": "https://www.espn.com/soccer/story/_/id/50600616/matildas-beat-colombia-womens-world-cup-defending-concern",
-        "image_url": "https://a.espncdn.com/photo/2026/1128/r1752686_1296x729_16-9.jpg",
+        "title": "VAR review: No Man City penalty vs. Arsenal was a big error",
+        "link": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+        "image_url": "https://a.espncdn.com/photo/2026/1129/r1753152_1296x729_16-9.jpg",
         "w": 1296,
         "h": 729,
         "focus_y": 0.35,
@@ -84,9 +60,9 @@
         "flag": "🇺🇸"
     },
     {
-        "title": "Palmeiras' Libertadores triumph cements Brazil's dominance in South America",
-        "link": "https://www.espn.com/soccer/story/_/id/50626687/palmeiras-copa-libertadores-brazil-dominance",
-        "image_url": "https://a.espncdn.com/photo/2026/1129/r1752740_1296x729_16-9.jpg",
+        "title": "Micah Richards blasts 'disgrace' VAR call for Man City against Arsenal",
+        "link": "https://www.espn.com/soccer/story/_/id/50636084/arsenal-manchester-city-micah-richards-disgrace-premier-league",
+        "image_url": "https://a.espncdn.com/photo/2026/1129/r1753150_1296x729_16-9.jpg",
         "w": 1296,
         "h": 729,
         "focus_y": 0.35,
@@ -96,9 +72,9 @@
         "flag": "🇺🇸"
     },
     {
-        "title": "Sources: USL Super League weighs dropping down to 2nd division amid financial woes",
-        "link": "https://www.espn.com/soccer/story/_/id/50627325/usl-super-league-drop-2nd-division-amid-financial-woes",
-        "image_url": "https://a.espncdn.com/photo/2024/0917/r1388003_1296x729_16-9.jpg",
+        "title": "Mikel Arteta: 'Super worried' Arsenal would concede penalty against Man City",
+        "link": "https://www.espn.com/soccer/story/_/id/50636048/mikel-arteta-arsenal-man-city-gyokeres",
+        "image_url": "https://a.espncdn.com/photo/2026/1129/r1753154_1296x729_16-9.jpg",
         "w": 1296,
         "h": 729,
         "focus_y": 0.35,
@@ -108,9 +84,9 @@
         "flag": "🇺🇸"
     },
     {
-        "title": "Ramón Sosa scores the winner as Palmeiras secure fourth Copa Libertadores crown",
-        "link": "https://www.espn.com/soccer/story/_/id/50626826/ramon-sosa-palmeiras-copa-libertadores-crown",
-        "image_url": "https://a.espncdn.com/photo/2026/1128/r1752731_1296x729_16-9.jpg",
+        "title": "Arsenal, Man City battle in thriller that'll be remembered for controversy",
+        "link": "https://www.espn.com/soccer/story/_/id/50634488/arsenal-man-city-referee-controversy-var-penalty-thriller-premier-league",
+        "image_url": "https://a.espncdn.com/photo/2026/1129/r1753125_1296x729_16-9.jpg",
         "w": 1296,
         "h": 729,
         "focus_y": 0.35,
@@ -120,9 +96,9 @@
         "flag": "🇺🇸"
     },
     {
-        "title": "José Mourinho defends Vinícius Júnior after difficult reception from Real Madrid fans",
-        "link": "https://www.espn.com/soccer/story/_/id/50626435/jose-mourinho-vinicius-junior-real-madrid-alaves",
-        "image_url": "https://a.espncdn.com/photo/2026/1128/r1752719_1296x729_16-9.jpg",
+        "title": "Premier League recap:  Arsenal draw Man City; Liverpool draw Everton",
+        "link": "https://www.espn.com/soccer/story/_/id/50614433/live-updates-everton-liverpool-arsenal-manchester-city",
+        "image_url": "https://a.espncdn.com/photo/2026/1129/r1753010_1296x729_16-9.jpg",
         "w": 1296,
         "h": 729,
         "focus_y": 0.35,
@@ -132,9 +108,21 @@
         "flag": "🇺🇸"
     },
     {
-        "title": "Arsenal's Mikel Arteta hails impact of 'phenomenal' Ezri Konsa",
-        "link": "https://www.espn.com/soccer/story/_/id/50625979/arsenal-mikel-arteta-ezri-konsa",
-        "image_url": "https://a.espncdn.com/photo/2026/1124/r1750743_1296x729_16-9.jpg",
+        "title": "Timber salvages Arsenal point in feisty clash with Man City",
+        "link": "http://www.espn.com/soccer/report/_/gameId/401878753",
+        "image_url": "https://a.espncdn.com/photo/2026/1129/r1753088_594x334_16-9.jpg",
+        "w": 594,
+        "h": 334,
+        "focus_y": 0.35,
+        "source_title1": "ESPN",
+        "source_title2": "Football",
+        "source_color": "#ff0021",
+        "flag": "🇺🇸"
+    },
+    {
+        "title": "Flick in awe of Raphinha's 'hunger' after third hat trick of season for Barça",
+        "link": "https://www.espn.com/soccer/story/_/id/50634597/flick-awe-raphinha-third-hat-trick-barcelona",
+        "image_url": "https://a.espncdn.com/photo/2026/1129/r1753090_1296x729_16-9.jpg",
         "w": 1296,
         "h": 729,
         "focus_y": 0.35,
@@ -144,21 +132,9 @@
         "flag": "🇺🇸"
     },
     {
-        "title": "Jude Bellingham sent off as Alavés halt Real Madrid's 10-game winning streak",
-        "link": "http://www.espn.com/soccer/report/_/gameId/401882789",
-        "image_url": "https://a.espncdn.com/photo/2026/1128/r1752670_1296x729_16-9.jpg",
-        "w": 1295,
-        "h": 729,
-        "focus_y": 0.35,
-        "source_title1": "ESPN",
-        "source_title2": "Football",
-        "source_color": "#ff0021",
-        "flag": "🇺🇸"
-    },
-    {
-        "title": "Jude Bellingham sent off for diving as Real Madrid slump to Alavés defeat",
-        "link": "https://www.espn.com/soccer/story/_/id/50625346/jude-bellingham-diving-real-madrid-alaves-defeat",
-        "image_url": "https://a.espncdn.com/photo/2026/1128/r1752659_1296x729_16-9.jpg",
+        "title": "Arsenal rescue draw, Man City denied a last-gasp penalty appeal",
+        "link": "https://www.espn.com/soccer/story/_/id/50634775/arsenal-draw-man-city-gianluigi-donnarumma",
+        "image_url": "https://a.espncdn.com/photo/2026/1129/r1753126_1296x729_16-9.jpg",
         "w": 1296,
         "h": 729,
         "focus_y": 0.35,
@@ -168,9 +144,33 @@
         "flag": "🇺🇸"
     },
     {
-        "title": "Senny Mayulu and Ousmane Dembélé strike as PSG ease past Lorient",
-        "link": "http://www.espn.com/soccer/report/_/gameId/401876387",
-        "image_url": "https://a.espncdn.com/photo/2026/1128/r1752630_1296x729_16-9.jpg",
+        "title": "Sirius FC beat Zlatan Ibrahimovic part-owned Hammarby to Swedish title",
+        "link": "https://www.espn.com/soccer/story/_/id/50634100/ibrahimovic-owned-club-lose-swedish-league-title",
+        "image_url": "https://a.espncdn.com/photo/2026/1129/r1753049_594x334_16-9.jpg",
+        "w": 594,
+        "h": 334,
+        "focus_y": 0.35,
+        "source_title1": "ESPN",
+        "source_title2": "Football",
+        "source_color": "#ff0021",
+        "flag": "🇺🇸"
+    },
+    {
+        "title": "Raphinha hits hat trick as Barcelona breeze past Deportivo",
+        "link": "http://www.espn.com/soccer/report/_/gameId/401882794",
+        "image_url": "https://a.espncdn.com/photo/2026/1129/r1753020_1296x729_16-9.jpg",
+        "w": 1296,
+        "h": 729,
+        "focus_y": 0.35,
+        "source_title1": "ESPN",
+        "source_title2": "Football",
+        "source_color": "#ff0021",
+        "flag": "🇺🇸"
+    },
+    {
+        "title": "Manchester United have the worst defense in Europe's top five leagues",
+        "link": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+        "image_url": "https://a.espncdn.com/photo/2026/1128/r1752497_1296x729_16-9.jpg",
         "w": 1296,
         "h": 729,
         "focus_y": 0.35,
