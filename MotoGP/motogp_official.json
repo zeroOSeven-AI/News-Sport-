@@ -1,5 +1,20 @@
 [
     {
+        "title": "Talking Points:",
+        "link": "https://www.motogp.com/en/news/2026/11/30/talking-points-it-was-the-shortest-race-of-my-career/1269272",
+        "image_url": "https://resources.motogp.pulselive.com/photo-resources/2026/11/30/2e836b85-54ef-4049-b3a3-735ca5302b14/Talking-Points-Valencia-GP.jpg?width=1200&height=630",
+        "w": 1200,
+        "h": 630,
+        "focus_y": 0.35,
+        "published_at": "2026-11-30T11:02:40Z",
+        "author": "MotoGP",
+        "description": "The biggest topics from a weekend of emotional farewells, history and unforgettable racing in Valencia",
+        "source_title1": "MOTO GP",
+        "source_title2": "MotoGP",
+        "source_color": "#00AEEF",
+        "flag": "🇪🇸"
+    },
+    {
         "title": "Marc Marquez claims P2 in emotional Valencia farewell as flawless Fernandez wins",
         "link": "https://www.motogp.com/en/news/2026/11/29/marc-marquez-claims-p2-in-emotional-valencia-farewell-as-flawless-fernandez-wins/1268368",
         "image_url": "https://resources.motogp.pulselive.com/photo-resources/2026/11/29/1fa8f176-a1ae-46fb-a1b5-9af7209371d3/Report-MGP-GP-VAL-TOP.jpg?width=1200&height=630",
@@ -150,21 +165,6 @@
         "flag": "🇪🇸"
     },
     {
-        "title": "MEDIA DAY DISPATCH: one last hurrah ahead of 2026’s final round",
-        "link": "https://www.motogp.com/en/news/2026/11/26/media-day-dispatch-one-last-hurrah-ahead-of-2026s-final-round/1268361",
-        "image_url": "https://resources.motogp.pulselive.com/photo-resources/2026/11/26/b9e8a67f-ea03-45c6-9cb8-908eec5f4370/LG9_0336.jpg?width=1200&height=630",
-        "w": 1200,
-        "h": 630,
-        "focus_y": 0.35,
-        "published_at": "2026-11-26T17:00:00Z",
-        "author": "MotoGP",
-        "description": "MotoGP has criss-crossed the world and seen it all but we’re in our traditional curtain-closer: Valencia",
-        "source_title1": "MOTO GP",
-        "source_title2": "MotoGP",
-        "source_color": "#00AEEF",
-        "flag": "🇪🇸"
-    },
-    {
         "title": "Joan Mir to return for final Honda farewell in Valencia",
         "link": "https://www.motogp.com/en/news/2026/11/26/joan-mir-to-return-for-final-honda-farewell-in-valencia/1268287",
         "image_url": "https://resources.motogp.pulselive.com/photo-resources/2026/06/21/f9fbf7d2-2029-4a78-9a15-8095875c54dc/RD9_Brno_Mir_2026-07056-large.jpg?width=1200&height=630",
@@ -180,21 +180,6 @@
         "flag": "🇪🇸"
     },
     {
-        "title": "Ricardo Tormo classics: the best of the Valencia GP",
-        "link": "https://www.motogp.com/en/news/2026/11/25/ricardo-tormo-classics-the-best-of-the-valencia-gp/821345",
-        "image_url": "https://resources.motogp.pulselive.com/photo-resources/2025/11/12/4a83a938-b41e-44ba-8076-e7bf4ecbf71c/NG7_8071.jpg?width=1200&height=630",
-        "w": 1200,
-        "h": 630,
-        "focus_y": 0.35,
-        "published_at": "2026-11-25T11:00:00Z",
-        "author": "MotoGP",
-        "description": "We’ve left the best for last! The Valencia GP is here, and what better way to settle in for our final trip than to look back at six legendary battles!",
-        "source_title1": "MOTO GP",
-        "source_title2": "MotoGP",
-        "source_color": "#00AEEF",
-        "flag": "🇪🇸"
-    },
-    {
         "title": "Bagnaia sidelined from Valencia, Lecuona to stand in",
         "link": "https://www.motogp.com/en/news/2026/11/25/bagnaia-sidelined-from-valencia-lecuona-to-stand-in/1268169",
         "image_url": "https://resources.motogp.pulselive.com/photo-resources/2026/11/25/d910fb66-77ec-4b1a-9873-86bbc8dfa625/_DS_2127.jpg?width=1200&height=630",
@@ -204,6 +189,21 @@
         "published_at": "2026-11-25T10:17:44Z",
         "author": "MotoGP",
         "description": "The #63 concludes his Ducati chapter off-track as it’s confirmed he won’t be taking part in the 2026 finale",
+        "source_title1": "MOTO GP",
+        "source_title2": "MotoGP",
+        "source_color": "#00AEEF",
+        "flag": "🇪🇸"
+    },
+    {
+        "title": "HOT HEADLINES: Valencia brings the fireworks for sold-out finale",
+        "link": "https://www.motogp.com/en/news/2026/11/25/hot-headlines-valencia-brings-the-fireworks-for-sold-out-finale/1268061",
+        "image_url": "https://resources.motogp.pulselive.com/photo-resources/2026/11/25/bdba3787-f0a7-4ba2-b6b3-fa3cd6288980/Valencia-GP16x9.png?width=1200&height=630",
+        "w": 1200,
+        "h": 630,
+        "focus_y": 0.35,
+        "published_at": "2026-11-25T08:30:00Z",
+        "author": "MotoGP",
+        "description": "The final round is here, and where else but Valencia? The title has been won but there’s still plenty at stake as we go racing for one final time in 2026",
         "source_title1": "MOTO GP",
         "source_title2": "MotoGP",
         "source_color": "#00AEEF",
