@@ -1,5 +1,20 @@
 [
     {
+        "title": "The performance drop from MotoGP's 1000cc bikes to 850cc as shown in Valencia test",
+        "link": "https://www.autosport.com/motogp/news/performance-drop-from-motogp-1000cc-bikes-to-850cc/10879811/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk",
+        "image_url": "https://cdn-1.motorsport.com/images/amp/0R7B3gg2/s6/marco-bezzecchi-aprilia-racing-2.jpg",
+        "w": 1200,
+        "h": 799,
+        "focus_y": 0.5,
+        "published_at": "2026-12-02T09:40:25+00:00",
+        "author": null,
+        "description": "Data from the Valencia test provides first clues about the performance disparity between MotoGP’s 850cc and 1000cc bikes",
+        "source_title1": "AUTOSPORT",
+        "source_title2": "MotoGP",
+        "source_color": "#000000",
+        "flag": "🇬🇧"
+    },
+    {
         "title": "MotoGP Valencia test: Quartararo fastest on Honda debut as 850cc era begins",
         "link": "https://www.autosport.com/motogp/news/motogp-valencia-test-quartararo-fastest-on-honda-debut/10879728/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk",
         "image_url": "https://cdn-1.motorsport.com/images/amp/6n7beyM0/s6/fabio-quartararo-honda-hrc-2.jpg",
@@ -279,21 +294,6 @@
         "published_at": "2026-11-27T10:44:41+00:00",
         "author": null,
         "description": "Bezzecchi fastest in a session overshadowed by Marquez’s retirement announcement",
-        "source_title1": "AUTOSPORT",
-        "source_title2": "MotoGP",
-        "source_color": "#000000",
-        "flag": "🇬🇧"
-    },
-    {
-        "title": "Marquez to retire from MotoGP after Valencia GP",
-        "link": "https://www.autosport.com/motogp/news/marc-marquez-announces-immediate-retirement-from-motogp-in-bombshell-announcement/10878137/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk",
-        "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAKbK0/s6/marc-marquez-ducati-team-2.jpg",
-        "w": 1200,
-        "h": 799,
-        "focus_y": 0.5,
-        "published_at": "2026-11-27T09:48:49+00:00",
-        "author": null,
-        "description": "Marquez will hang up his helmet at the end of this weekend's Valencia GP",
         "source_title1": "AUTOSPORT",
         "source_title2": "MotoGP",
         "source_color": "#000000",
