@@ -1,5 +1,20 @@
 [
     {
+        "title": "MotoGP governing body FIM announces results of presidential election",
+        "link": "https://www.crash.net/motogp/news/1111964/1/motogp-governing-body-fim-announces-results-presidential-election",
+        "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1367692_hires.jpg?width=1200",
+        "w": 1200,
+        "h": 800,
+        "focus_y": 0.5,
+        "published_at": "2026-12-05T09:39:21+00:00",
+        "author": null,
+        "description": "The FIM’s presidential election results have been declared",
+        "source_title1": "CRASH",
+        "source_title2": "MotoGP",
+        "source_color": "#00AEEF",
+        "flag": "🇬🇧"
+    },
+    {
         "title": "Giacomo Agostini “surprised and upset” by Valentino Rossi's “vulgar” remarks",
         "link": "https://www.crash.net/motogp/news/1112280/1/giacomo-agostini-surprised-and-upset-valentino-rossis-vulgar-remarks",
         "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1365397_hires_1600x900.jpg?width=1200",
@@ -279,21 +294,6 @@
         "published_at": "2026-12-05T13:12:06+00:00",
         "author": null,
         "description": "Reports from Andorran media say Fabio Quartararo’s home was burgled this week",
-        "source_title1": "CRASH",
-        "source_title2": "MotoGP",
-        "source_color": "#00AEEF",
-        "flag": "🇬🇧"
-    },
-    {
-        "title": "850cc vs 1000cc: First Sprint comparison at Valencia MotoGP test",
-        "link": "https://www.crash.net/motogp/news/1111881/1/850cc-vs-1000cc-first-sprint-comparison-valencia-motogp-test",
-        "image_url": "https://www.crash.net/sites/default/files/2026-12/alonso-marquez_1600x900.jpg?width=1200",
-        "w": 1200,
-        "h": 675,
-        "focus_y": 0.35,
-        "published_at": "2026-12-04T10:50:33+00:00",
-        "author": null,
-        "description": "David Alonso’s 850cc Sprint simulation and Marc Marquez’s long run offered an early comparison with 1000cc MotoGP performances at the Valencia test.",
         "source_title1": "CRASH",
         "source_title2": "MotoGP",
         "source_color": "#00AEEF",
