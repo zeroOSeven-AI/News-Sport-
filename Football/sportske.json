@@ -1,8 +1,8 @@
 [
     {
-        "title": "I Srpkinja upletena u veliki skandal u Hrvatskoj! Nikol Paleček optužena je za namještanje tri meča u Osijeku, uz pokušaje namještanja još sedam mečeva i niz drugih kaznenih radnji",
-        "link": "https://sportske.jutarnji.hr/sportske/tenis/tenis-mix/i-srpkinja-upletena-u-veliki-skandal-u-hrvatskoj-15776070",
-        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_40151378_640.png",
+        "title": "Ništa od pomirenja na Rujevici? Fruka bi mogao dočekati novi nezgodan scenarij Momčad s Rujevice želi u dobrom raspoloženju na stanku, a to podrazumijeva pobjedu u subotu protiv Slavena",
+        "link": "https://sportske.jutarnji.hr/sportske/nogomet/hnl/prva-hnl/nista-od-pomirenja-na-rujevici-fruka-bi-mogao-docekati-novi-nezgodan-scenarij-15776108",
+        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/17/k_39326530_640.jpg",
         "w": 640,
         "h": 640,
         "focus_y": 0.35,
@@ -12,9 +12,33 @@
         "flag": "🇭🇷"
     },
     {
-        "title": "Odabrali smo najbolje Hrvate u KL: Nitko iz Hajduka, Matanović drugi, prvi je dragulj sa sve važnijom ulogom",
-        "link": "https://sportske.jutarnji.hr/sportske/nogomet/odabrali-smo-najbolje-hrvate-u-kl-nitko-iz-hajduka-matanovic-drugi-prvi-je-dragulj-sa-sve-vaznijom-ulogom-15776074",
-        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_40124976_640.jpg",
+        "title": "Filip Hrgović na dodjeli u Zagrebu: ‘Dvojio sam hoću li uopće doći, 10 godina me ne zovete‘",
+        "link": "https://sportske.jutarnji.hr/sportske/fightsite/k1-i-boks/filip-hrgovic-na-dodjeli-u-zagrebu-dvojio-sam-hocu-li-uopce-doci-10-godina-me-ne-zovete-15776083",
+        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_39976866_640.jpg",
+        "w": 640,
+        "h": 640,
+        "focus_y": 0.35,
+        "source_title1": "SPORTSKE NOVOSTI",
+        "source_title2": "Football",
+        "source_color": "#007aff",
+        "flag": "🇭🇷"
+    },
+    {
+        "title": "Kovtun: ‘Hvala svima koji su mi omogućili nastupe za Hrvatsku‘. Glavina ‘utješio‘ Hrgovića",
+        "link": "https://sportske.jutarnji.hr/sportske/sport-mix/ostali-sportovi/kovtun-hvala-svima-koji-su-mi-omogucili-nastupe-za-hrvatsku-glavina-utjesio-hrgovica-15776100",
+        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_40000738_640.jpg",
+        "w": 640,
+        "h": 640,
+        "focus_y": 0.35,
+        "source_title1": "SPORTSKE NOVOSTI",
+        "source_title2": "Football",
+        "source_color": "#007aff",
+        "flag": "🇭🇷"
+    },
+    {
+        "title": "I Srpkinja upletena u veliki skandal u Hrvatskoj!",
+        "link": "https://sportske.jutarnji.hr/sportske/tenis/tenis-mix/i-srpkinja-upletena-u-veliki-skandal-u-hrvatskoj-15776070",
+        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_40151378_640.png",
         "w": 640,
         "h": 640,
         "focus_y": 0.35,
@@ -36,9 +60,57 @@
         "flag": "🇭🇷"
     },
     {
+        "title": "Vatreni ove godine više neće zaigrati, ali vraća se za derbi koji će pokazati spremu za titulu",
+        "link": "https://sportske.jutarnji.hr/sportske/nogomet/vatreni-ove-godine-vise-nece-zaigrati-ali-vraca-se-za-derbi-koji-ce-pokazati-spremu-za-titulu-15776115",
+        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_39926829_640.jpg",
+        "w": 640,
+        "h": 640,
+        "focus_y": 0.35,
+        "source_title1": "SPORTSKE NOVOSTI",
+        "source_title2": "Football",
+        "source_color": "#007aff",
+        "flag": "🇭🇷"
+    },
+    {
         "title": "Dinamo je na njemu zaradio milijune, navijači ga obožavali, a samo pola sezone nakon prodaje mijenja klub?",
         "link": "https://sportske.jutarnji.hr/sportske/nogomet/dinamo-je-na-njemu-zaradio-milijune-navijaci-ga-obozavali-a-samo-pola-sezone-nakon-prodaje-mijenja-klub-15776068",
         "image_url": "https://media.jutarnji.hr/images/slike/2026/12/17/k_39764024_640.jpg",
+        "w": 640,
+        "h": 640,
+        "focus_y": 0.35,
+        "source_title1": "SPORTSKE NOVOSTI",
+        "source_title2": "Football",
+        "source_color": "#007aff",
+        "flag": "🇭🇷"
+    },
+    {
+        "title": "Trener javno prozvao Sergeja Jakirovića: ‘Sviđa mi se, ali ovo je bilo drsko‘",
+        "link": "https://sportske.jutarnji.hr/sportske/nogomet/trener-javno-prozvao-sergeja-jakirovica-svida-mi-se-ali-ovo-je-bilo-drsko-15776045",
+        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_40051248_640.jpg",
+        "w": 640,
+        "h": 640,
+        "focus_y": 0.35,
+        "source_title1": "SPORTSKE NOVOSTI",
+        "source_title2": "Football",
+        "source_color": "#007aff",
+        "flag": "🇭🇷"
+    },
+    {
+        "title": "Dinamovi su navijači euforični, ali Hajduk je pobjeđivao u Maksimiru i kad je zaostajao 20 bodova",
+        "link": "https://sportske.jutarnji.hr/sportske/nogomet/hnl/prva-hnl/dinamovi-su-navijaci-euforicni-ali-hajduk-je-pobjedivao-u-maksimiru-i-kad-je-zaostajao-20-bodova-15776097",
+        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/17/k_38882285_640.jpg",
+        "w": 640,
+        "h": 640,
+        "focus_y": 0.35,
+        "source_title1": "SPORTSKE NOVOSTI",
+        "source_title2": "Football",
+        "source_color": "#007aff",
+        "flag": "🇭🇷"
+    },
+    {
+        "title": "Veliki preokret Cibone u Čačku, Amerikanac ubacio 31 poen, sjajan i Badžim",
+        "link": "https://sportske.jutarnji.hr/sportske/kosarka/basket-international/veliki-preokret-cibone-u-cacku-amerikanac-ubacio-31-poen-sjajan-i-badzim-15776080",
+        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_39672430_640.jpg",
         "w": 640,
         "h": 640,
         "focus_y": 0.35,
@@ -72,9 +144,9 @@
         "flag": "🇭🇷"
     },
     {
-        "title": "Tucak: ‘Bio sam duboko potresen kad sam vidio vijest. Nije mi do šale, sama pomisao je grozna‘",
-        "link": "https://sportske.jutarnji.hr/sportske/sport-mix/vaterpolo/tucak-bio-sam-duboko-potresen-kad-sam-vidio-vijest-nije-mi-do-sale-sama-pomisao-je-grozna-15776062",
-        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_39804038_640.jpg",
+        "title": "Odabrali smo najbolje Hrvate u KL: Nitko iz Hajduka, Matanović drugi, prvi je dragulj sa sve važnijom ulogom",
+        "link": "https://sportske.jutarnji.hr/sportske/nogomet/odabrali-smo-najbolje-hrvate-u-kl-nitko-iz-hajduka-matanovic-drugi-prvi-je-dragulj-sa-sve-vaznijom-ulogom-15776074",
+        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_40124976_640.jpg",
         "w": 640,
         "h": 640,
         "focus_y": 0.35,
@@ -84,9 +156,9 @@
         "flag": "🇭🇷"
     },
     {
-        "title": "Trener javno prozvao Sergeja Jakirovića: ‘Sviđa mi se, ali ovo je bilo drsko‘",
-        "link": "https://sportske.jutarnji.hr/sportske/nogomet/trener-javno-prozvao-sergeja-jakirovica-svida-mi-se-ali-ovo-je-bilo-drsko-15776045",
-        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_40051248_640.jpg",
+        "title": "Obračun ‘cimera‘: Peternac po nove bodove, sprema li Krznar ofenzivniji pristup?",
+        "link": "https://sportske.jutarnji.hr/sportske/nogomet/hnl/prva-hnl/obracun-cimera-peternac-po-nove-bodove-sprema-li-krznar-ofenzivniji-pristup-15776117",
+        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_40049651_640.jpg",
         "w": 640,
         "h": 640,
         "focus_y": 0.35,
@@ -96,21 +168,9 @@
         "flag": "🇭🇷"
     },
     {
-        "title": "Velimir Zajec govorio o zvijezdi u maksimirskom izlogu: ‘Kod vas bi igrao bez problema‘",
+        "title": "Velimir Zajec govorio o zvijezdi u maksimirskom izlogu: ‘Kod vas bi igrao bez problema‘ ‘Panathinaikos je promijenio momčad i istina je da do danas nisam vidio dovoljno utakmica da bih razumio kako točno igra, no poznajem Domingueza‘",
         "link": "https://sportske.jutarnji.hr/sportske/nogomet/hnl/prva-hnl/velimir-zajec-govorio-grcima-o-zvijezdi-u-maksimirskom-izlogu-kod-vas-bi-igrao-bez-problema-15776059",
         "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_39750303_640.jpg",
-        "w": 640,
-        "h": 640,
-        "focus_y": 0.35,
-        "source_title1": "SPORTSKE NOVOSTI",
-        "source_title2": "Football",
-        "source_color": "#007aff",
-        "flag": "🇭🇷"
-    },
-    {
-        "title": "BBC: Hull City je pod istragom",
-        "link": "https://sportske.jutarnji.hr/sportske/nogomet/bbc-hull-city-je-pod-istragom-15776051",
-        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_40150760_640.jpg",
         "w": 640,
         "h": 640,
         "focus_y": 0.35,
@@ -156,9 +216,9 @@
         "flag": "🇭🇷"
     },
     {
-        "title": "Šafarić uoči Lokomotive: ‘Utakmica u kojoj možemo dokazati da pripadamo društvu najboljih‘",
-        "link": "https://sportske.jutarnji.hr/sportske/nogomet/hnl/prva-hnl/safaric-uoci-lokomotive-utakmica-u-kojoj-mozemo-dokazati-da-pripadamo-drustvu-najboljih-15776030",
-        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/17/k_39882861_640.jpg",
+        "title": "Hrvatska ima novog najskupljeg nogometaša!",
+        "link": "https://sportske.jutarnji.hr/sportske/nogomet/nogomet-mix/hrvatska-ima-novog-najskupljeg-nogometasa-15775940",
+        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_39331730_640.jpg",
         "w": 640,
         "h": 640,
         "focus_y": 0.35,
@@ -168,69 +228,9 @@
         "flag": "🇭🇷"
     },
     {
-        "title": "Bilić: ‘Nije to skupina ‘četiri kafića‘. Jaki smo i svjesni smo toga. Ne valja biti preskroman‘ ‘Meni reprezentacija nije nikakva odskočna daska, doveden sam da ostvarim veliki rezultat i imam plan kako sa svojim suradnicima to ostvariti‘, dodao je",
-        "link": "https://sportske.jutarnji.hr/sportske/nogomet/bilic-nije-to-skupina-cetiri-kafica-jaki-smo-i-svjesni-smo-toga-ne-valja-biti-preskroman-15775988",
-        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_39954559_640.jpg",
-        "w": 640,
-        "h": 640,
-        "focus_y": 0.35,
-        "source_title1": "SPORTSKE NOVOSTI",
-        "source_title2": "Football",
-        "source_color": "#007aff",
-        "flag": "🇭🇷"
-    },
-    {
-        "title": "Leko najavio derbi: ‘Drago mi je da je Hajduk bio dobar u Europi, a za utakmicu nam nedostaje jedan igrač‘",
-        "link": "https://sportske.jutarnji.hr/sportske/nogomet/hnl/prva-hnl/leko-najavio-derbi-drago-mi-je-da-je-hajduk-bio-dobar-u-europi-a-za-utakmicu-nam-nedostaje-jedan-igrac-15775949",
-        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_40087335_640.jpg",
-        "w": 640,
-        "h": 640,
-        "focus_y": 0.35,
-        "source_title1": "SPORTSKE NOVOSTI",
-        "source_title2": "Football",
-        "source_color": "#007aff",
-        "flag": "🇭🇷"
-    },
-    {
-        "title": "Sudačka komisija utvrdila grešku, ali crveni karton ostaje! NK Osijek: ‘Razočarani smo‘",
-        "link": "https://sportske.jutarnji.hr/sportske/nogomet/hnl/prva-hnl/sudacka-komisija-utvrdila-gresku-ali-crveni-karton-ostaje-nk-osijek-razocarani-smo-15775973",
-        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_40087401_640.jpg",
-        "w": 640,
-        "h": 640,
-        "focus_y": 0.35,
-        "source_title1": "SPORTSKE NOVOSTI",
-        "source_title2": "Football",
-        "source_color": "#007aff",
-        "flag": "🇭🇷"
-    },
-    {
-        "title": "Pokazao je da ipak nije ‘kanta‘! A drugi hajdukovac odigrao je doktorski, iako je u HNL-u izgledao smiješno",
-        "link": "https://sportske.jutarnji.hr/sportske/nogomet/konferencijska-liga/ipak-je-pokazao-da-nije-kanta-a-drugi-hajdukovac-odigrao-je-doktorski-iako-je-u-hnl-u-izgledao-smijesno-15775917",
-        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_40147873_640.jpg",
-        "w": 640,
-        "h": 640,
-        "focus_y": 0.35,
-        "source_title1": "SPORTSKE NOVOSTI",
-        "source_title2": "Football",
-        "source_color": "#007aff",
-        "flag": "🇭🇷"
-    },
-    {
-        "title": "Hrvatski nogometaš na Tajlandu zaprosio anonimnu brinetu",
-        "link": "https://sportske.jutarnji.hr/sportske/nogomet/nogomet-mix/hrvatski-nogometas-na-tajlandu-zaprosio-anonimnu-brinetu-15775935",
-        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_40149486_640.jpg",
-        "w": 640,
-        "h": 640,
-        "focus_y": 0.35,
-        "source_title1": "SPORTSKE NOVOSTI",
-        "source_title2": "Football",
-        "source_color": "#007aff",
-        "flag": "🇭🇷"
-    },
-    {
-        "title": "Britanski mediji objavili veliku vijest! Evo gdje bi Mateo Kovačić mogao nastaviti karijeru",
-        "link": "https://sportske.jutarnji.hr/sportske/nogomet/transferi/britanski-mediji-objavili-veliku-vijest-evo-gdje-bi-mateo-kovacic-mogao-nastaviti-karijeru-15775889",
-        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_39859694_640.jpg",
+        "title": "Rakitić Bayernu preporučio Vatrenog: ‘Ako do ovog transfera dođe, bila bi to situacija u kojoj svi dobivaju‘",
+        "link": "https://sportske.jutarnji.hr/sportske/nogomet/rakitic-bayernu-preporucio-vatrenog-ako-do-ovog-transfera-dode-bila-bi-to-situacija-u-kojoj-svi-dobivaju-15775970",
+        "image_url": "https://media.jutarnji.hr/images/slike/2026/12/18/k_39724159_640.jpg",
         "w": 640,
         "h": 640,
         "focus_y": 0.35,
