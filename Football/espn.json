@@ -1,5 +1,17 @@
 [
     {
+        "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+        "link": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
+        "image_url": "https://a.espncdn.com/photo/2026/0827/r1707823_1296x729_16-9.jpg",
+        "w": 1296,
+        "h": 729,
+        "focus_y": 0.35,
+        "source_title1": "ESPN",
+        "source_title2": "Football",
+        "source_color": "#ff0021",
+        "flag": "🇺🇸"
+    },
+    {
         "title": "RB Leipzig rule out January transfer for Arsenal-linked Antonio Nusa",
         "link": "https://www.espn.com/soccer/story/_/id/50813013/rb-leipzig-arsenal-antonio-nusa-transfer",
         "image_url": "https://a.espncdn.com/photo/2026/1217/r1761390_1296x729_16-9.jpg",
@@ -159,18 +171,6 @@
         "title": "Two men charged after Spurs' Udogie was allegedly threatened with gun",
         "link": "https://www.espn.com/soccer/story/_/id/50810568/tottenham-destiny-udogie-gun-threatened-police-charge",
         "image_url": "https://a.espncdn.com/photo/2026/1217/r1761252_1296x729_16-9.jpg",
-        "w": 1296,
-        "h": 729,
-        "focus_y": 0.35,
-        "source_title1": "ESPN",
-        "source_title2": "Football",
-        "source_color": "#ff0021",
-        "flag": "🇺🇸"
-    },
-    {
-        "title": "Dallas to host Concacaf Gold Cup final on July 11",
-        "link": "https://www.espn.com/soccer/story/_/id/50810418/dallas-host-concacaf-gold-cup-final-july-11",
-        "image_url": "https://a.espncdn.com/photo/2026/0714/r1689254_1296x729_16-9.jpg",
         "w": 1296,
         "h": 729,
         "focus_y": 0.35,
