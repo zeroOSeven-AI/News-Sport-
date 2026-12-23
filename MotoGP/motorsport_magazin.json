@@ -1,5 +1,20 @@
 [
     {
+        "title": "MotoGP - \"Ein Albtraum!\" - Wie die moderne MotoGP die Fahrer auf und neben der Strecke auslaugt",
+        "link": "https://www.motorsport-magazin.com/motogp/news-300128-ein-albtraum-wie-die-moderne-motogp-die-fahrer-auf-und-neben-der-strecke-auslaugt/",
+        "image_url": "https://images.motorsport-magazin.com/images/1200/627/q_80/1118135.jpg",
+        "w": 1200,
+        "h": 627,
+        "focus_y": 0.5,
+        "published_at": "2026-12-23T11:00:00+01:00",
+        "author": "Tobias Mühlbauer",
+        "description": "Cal Crutchlow wurde 2026 nochmal als Ersatzpilot aus der MotoGP-Rente geholt. Er sieht die vollgepackten Rennwochenenden der Königsklasse kritisch.",
+        "source_title1": "MOTORSPORT MAGAZIN",
+        "source_title2": "MotoGP",
+        "source_color": "#FFD300",
+        "flag": "🇩🇪"
+    },
+    {
         "title": "MotoGP - Im Gegensatz zu MotoGP-Kollegen: Warum Marc Marquez nicht in der Steueroase Andorra lebt",
         "link": "https://www.motorsport-magazin.com/motogp/news-299612-im-gegensatz-zu-motogp-kollegen-warum-marc-marquez-nicht-in-der-steueroase-andorra-lebt/",
         "image_url": "https://images.motorsport-magazin.com/images/1200/627/q_80/1126273.jpg",
@@ -279,21 +294,6 @@
         "published_at": "2026-12-10T14:40:00+01:00",
         "author": "Tobias Mühlbauer",
         "description": "Das MotoGP-Projekt in Adelaide sorgt weiter für Unmut. Gesundheitsexperten haben nun in einem Brief an die Regierung neue Argumente ihres Widerstands vorgelegt.",
-        "source_title1": "MOTORSPORT MAGAZIN",
-        "source_title2": "MotoGP",
-        "source_color": "#FFD300",
-        "flag": "🇩🇪"
-    },
-    {
-        "title": "MotoGP - Sicherheitsbedenken! Marc Marquez muss MotoGP-Weltmeisterfeier kurzfristig absagen",
-        "link": "https://www.motorsport-magazin.com/motogp/news-301631-sicherheitsbedenken-marc-marquez-muss-motogp-weltmeisterfeier-kurzfristig-absagen/",
-        "image_url": "https://images.motorsport-magazin.com/images/1200/627/q_80/1134427.jpg",
-        "w": 1200,
-        "h": 627,
-        "focus_y": 0.5,
-        "published_at": "2026-12-10T12:30:00+01:00",
-        "author": "Yannik Grafmüller",
-        "description": "Eigentlich wollte Marc Marquez am Samstag in Barcelona seinen achten MotoGP-Titelgewinn mit den Fans feiern. Nun musste die WM-Party aber kurzfristig abgesagt werden.",
         "source_title1": "MOTORSPORT MAGAZIN",
         "source_title2": "MotoGP",
         "source_color": "#FFD300",
