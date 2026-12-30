@@ -1,5 +1,20 @@
 [
     {
+        "title": "MotoGP - Top-5: Die größten Aufholjagden der MotoGP-Geschichte",
+        "link": "https://www.motorsport-magazin.com/motogp/news-301689-top-5-die-groessten-aufholjagden-der-motogp-geschichte/",
+        "image_url": "https://images.motorsport-magazin.com/images/1200/627/q_80/1136309.jpg",
+        "w": 1200,
+        "h": 627,
+        "focus_y": 0.5,
+        "published_at": "2026-12-30T12:00:00+01:00",
+        "author": "Yannik Grafmüller",
+        "description": "102 Punkte lag Marc Marquez in diesem Jahr zwischenzeitlich im Rückstand. Weltmeister wurde er am Ende dennoch. Das sind die fünf größten Aufholjagden der MotoGP-Geschichte.",
+        "source_title1": "MOTORSPORT MAGAZIN",
+        "source_title2": "MotoGP",
+        "source_color": "#FFD300",
+        "flag": "🇩🇪"
+    },
+    {
         "title": "MotoGP - Vollendung! Marc Marquez schließt den MotoGP-Kreis auf seine Art",
         "link": "https://www.motorsport-magazin.com/motogp/news-301655-vollendung-marc-marquez-schliesst-den-motogp-kreis-auf-seine-art/",
         "image_url": "https://images.motorsport-magazin.com/images/1200/627/q_80/1136270.jpg",
@@ -279,21 +294,6 @@
         "published_at": "2026-12-17T10:30:00+01:00",
         "author": "Yannik Grafmüller",
         "description": "2026 erlebte Fermin Aldeguer eine enttäuschende MotoGP-Saison, weil ihn zahlreiche Verletzungen immer wieder zurückwarfen. Sie könnten ihn auch 2027 noch ausbremsen.",
-        "source_title1": "MOTORSPORT MAGAZIN",
-        "source_title2": "MotoGP",
-        "source_color": "#FFD300",
-        "flag": "🇩🇪"
-    },
-    {
-        "title": "MotoGP-Sturzbilanz 2026: Das sind die größten Crashpiloten der Motorrad-WM",
-        "link": "https://www.motorsport-magazin.com/motogp/news-297191-motogp-sturzbilanz-2026-das-sind-die-groessten-crashpiloten-der-motorrad-wm/",
-        "image_url": "https://images.motorsport-magazin.com/images/1200/627/q_80/1122011.jpg",
-        "w": 1200,
-        "h": 627,
-        "focus_y": 0.5,
-        "published_at": "2026-12-16T10:30:00+01:00",
-        "author": "Tobias Mühlbauer",
-        "description": "Jeder stürzt einmal in der Motorrad-WM, doch manche haben die Tendenz zum Bruchpiloten. 2026 kommt der 'Sieger' der Sturzwertung aus der MotoGP. Die Bilanz.",
         "source_title1": "MOTORSPORT MAGAZIN",
         "source_title2": "MotoGP",
         "source_color": "#FFD300",
